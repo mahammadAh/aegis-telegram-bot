@@ -1,0 +1,61 @@
+# ===========================
+# .NET / C#
+# ===========================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# ===========================
+# System
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Env / Secrets
+# ===========================
+*.env
+*.env.*
+appsettings.Development.json
+
+# ===========================
+# Application data
+# ===========================
+wwwroot/policies/
+uploads/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Test images - allow these specific files for testing
+!passport-1.jpg
+!pl-vrc-1.jpg
+
+# ===========================
+# EF / Dapper
+# ===========================
+*.db
+*.sqlite
+*.mdf
+*.ldf
+
+
+# ===========================
+# Docker
+# ===========================
+*.pid
+

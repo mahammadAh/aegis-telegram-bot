@@ -1,0 +1,9 @@
+# Ignore build output
+bin/
+obj/
+
+# Ignore user secrets and local config
+*.user
+*.vs
+
+

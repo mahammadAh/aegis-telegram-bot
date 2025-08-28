@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  aegis-bot:
+    build: .
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__AzureSql=${AZURE_SQL_CONNECTION_STRING}
+      - Telegram__BotToken=${TELEGRAM_BOT_TOKEN}
+      - OpenAI__ApiKey=${OPENAI_API_KEY}
+      - Mindee__ApiKey=${MINDEE_API_KEY}
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
+      - ./policies:/app/wwwroot/policies
+    ports:
+      - "8080:80" 
